@@ -1,0 +1,18 @@
+{
+  "name": "LARVITECH",
+  "short_name": "LARVITECH",
+  "description": "Gestion de la reproduction et de la larviculture du tilapia, même sans connexion.",
+  "lang": "fr",
+  "start_url": "./#/tableau-de-bord",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#051c42",
+  "theme_color": "#051c42",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
